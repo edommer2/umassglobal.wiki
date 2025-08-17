@@ -18,7 +18,7 @@
 -Provides mainstream support across a variety of settings
 
 
-**3. General Education Teacher **
+**3. General Education Teacher**
 
 -Provides academic content in a general education setting
 

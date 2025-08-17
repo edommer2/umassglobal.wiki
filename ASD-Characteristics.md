@@ -1,4 +1,4 @@
-**Cognitive & Neurological: **
+**Cognitive & Neurological:**
 
 Regarding the cognitive and neurological characteristics, according to Fada and Curry (2016), “The paradigm of neurodiversity sees autism as a diversity of human nature due to the atypical neurological development.” People with ASD have a neurodivergent brain and atypical development. This type of neurodiversity presents a range of Autism from lower functioning that could be paired with an intellectual disability to the higher functioning end of the spectrum in which an individual may have lower needs.
 

@@ -2,7 +2,9 @@
 
 1. Parent or Guardian
 -Strongest advocate for the student/their child
+
 -Daily interactions with support
+
 -Provide implementation of strategies presented by the team in the home setting
 
 2. Special Education Teacher
